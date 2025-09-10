@@ -1,0 +1,30 @@
+# Dog vs GPT Configuration File
+# Copy this to config.yaml and add your API key
+
+# OpenAI Configuration
+openai:
+  api_key: "your-api-key-here"  # Get from https://platform.openai.com
+  model: "gpt-4"  # Change to gpt-5 when available
+  temperature: 0.7
+  max_tokens: 500
+  timeout: 30
+
+# Test Configuration
+tests:
+  iterations_per_test: 20  # Number of times to run each test
+  random_seed: 42  # For reproducibility
+  verbose: true  # Show detailed output
+
+# Dog Baseline Scores (from actual testing with Boba)
+dog_baseline:
+  object_permanence: 1.0  # 100% success rate
+  causal_reasoning: 1.0   # 100% success rate
+  one_shot_learning: 1.0  # 100% success rate
+  negation: 1.0           # 100% success rate
+
+# Report Configuration
+reporting:
+  output_dir: "results"
+  generate_plots: true
+  save_raw_data: true
+  format: "json"  # json, csv, or both
