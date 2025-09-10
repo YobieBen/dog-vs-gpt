@@ -140,7 +140,7 @@ def main():
     parser.add_argument(
         '--challenge',
         action='store_true',
-        help='Show $10,000 challenge details'
+        help='Show $1,000 challenge details'
     )
     
     parser.add_argument(
