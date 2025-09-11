@@ -68,9 +68,9 @@ If you use this benchmark in your research, please cite:
 
 ## Author
 
-**Yobie Benjamin** - PhD in Preprocessing and Graph Optimization
+**Yobie Benjamin** - Researcher in Preprocessing and Graph Optimization
 
-- Twitter: [@yobiebenjamin](https://twitter.com/yobiebenjamin)
+- Twitter: [@yobie](https://x.com/yobie)
 - Dog: Boba (smarter than your LLM)
 
 ## License
