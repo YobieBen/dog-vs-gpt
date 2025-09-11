@@ -71,6 +71,7 @@ If you use this benchmark in your research, please cite:
 **Yobie Benjamin** - Researcher in Preprocessing and Graph Optimization
 
 - Twitter: [@yobie](https://x.com/yobie)
+- linkedin.com/in/yobie
 - Dog: Boba (smarter than your LLM)
 
 ## License
